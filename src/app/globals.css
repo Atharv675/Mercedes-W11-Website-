@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mercedes-black: #0a0a0a;
+  --color-mercedes-teal: #00d2be;
+  --color-bright-teal: #00fff0;
+  --color-carbon-gray: #2a2a2a;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-mercedes-black);
+    color: white;
+    overscroll-behavior: none;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-mercedes-black);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-mercedes-teal);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-bright-teal);
+  }
+}
